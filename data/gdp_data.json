@@ -3,7 +3,7 @@
     "source": "IMF DataMapper",
     "indicator": "NGDPD",
     "description": "GDP, current prices (USD billions)",
-    "fetched_at": "2026-11-08T05:27:15.793139",
+    "fetched_at": "2026-11-15T05:46:51.283367",
     "available_years": [
       "2031",
       "2030",

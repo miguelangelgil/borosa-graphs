@@ -3,7 +3,7 @@
     "source": "IMF DataMapper",
     "indicator": "NGDPD * GGXWDG_NGDP / 100",
     "description": "General government gross debt (USD billions, calculated)",
-    "fetched_at": "2026-11-08T05:27:16.798242",
+    "fetched_at": "2026-11-15T05:46:52.542181",
     "available_years": [
       "2031",
       "2030",

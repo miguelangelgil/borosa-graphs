@@ -5,40 +5,40 @@
     "description": "Weekly initial jobless claims. Rising claims signal labor market weakness. Sharp increases often precede recessions.",
     "unit": "weekly claims",
     "per_capita_unit": "claims per million population",
-    "fetched_at": "2026-11-15T05:47:18.061059",
+    "fetched_at": "2026-11-22T05:59:42.814664",
     "warning_threshold": "Increases >20% from baseline",
     "total_countries": 20,
-    "high_risk_count": 4,
-    "average_per_million": 406.1
+    "high_risk_count": 6,
+    "average_per_million": 384.9
   },
   "data": [
-    {
-      "code": "USA",
-      "country": "United States",
-      "region": "Americas",
-      "claims": 281969,
-      "claims_per_million": 852.0,
-      "change_from_baseline": 28.2,
-      "trend": "rising sharply",
-      "risk_level": "high"
-    },
     {
       "code": "SWE",
       "country": "Sweden",
       "region": "Europe",
-      "claims": 7362,
-      "claims_per_million": 736.0,
-      "change_from_baseline": 22.7,
-      "trend": "rising sharply",
-      "risk_level": "high"
+      "claims": 7165,
+      "claims_per_million": 716.0,
+      "change_from_baseline": 19.4,
+      "trend": "rising",
+      "risk_level": "medium"
+    },
+    {
+      "code": "USA",
+      "country": "United States",
+      "region": "Americas",
+      "claims": 206960,
+      "claims_per_million": 625.0,
+      "change_from_baseline": -5.9,
+      "trend": "stable",
+      "risk_level": "low"
     },
     {
       "code": "NZL",
       "country": "New Zealand",
       "region": "Oceania",
-      "claims": 3152,
-      "claims_per_million": 630.0,
-      "change_from_baseline": 5.1,
+      "claims": 3077,
+      "claims_per_million": 615.0,
+      "change_from_baseline": 2.6,
       "trend": "increasing",
       "risk_level": "low"
     },
@@ -46,68 +46,108 @@
       "code": "AUS",
       "country": "Australia",
       "region": "Oceania",
-      "claims": 15371,
-      "claims_per_million": 591.0,
-      "change_from_baseline": 28.1,
+      "claims": 14564,
+      "claims_per_million": 560.0,
+      "change_from_baseline": 21.4,
       "trend": "rising sharply",
       "risk_level": "high"
-    },
-    {
-      "code": "NLD",
-      "country": "Netherlands",
-      "region": "Europe",
-      "claims": 9264,
-      "claims_per_million": 545.0,
-      "change_from_baseline": 15.8,
-      "trend": "rising",
-      "risk_level": "medium"
     },
     {
       "code": "TUR",
       "country": "Turkey",
       "region": "Europe",
-      "claims": 45848,
-      "claims_per_million": 539.0,
-      "change_from_baseline": 1.9,
+      "claims": 46060,
+      "claims_per_million": 542.0,
+      "change_from_baseline": 2.4,
       "trend": "increasing",
       "risk_level": "low"
-    },
-    {
-      "code": "ESP",
-      "country": "Spain",
-      "region": "Europe",
-      "claims": 24734,
-      "claims_per_million": 526.0,
-      "change_from_baseline": 17.8,
-      "trend": "rising",
-      "risk_level": "medium"
     },
     {
       "code": "ITA",
       "country": "Italy",
       "region": "Europe",
-      "claims": 27009,
-      "claims_per_million": 450.0,
-      "change_from_baseline": 12.5,
+      "claims": 31085,
+      "claims_per_million": 518.0,
+      "change_from_baseline": 29.5,
+      "trend": "rising sharply",
+      "risk_level": "high"
+    },
+    {
+      "code": "ESP",
+      "country": "Spain",
+      "region": "Europe",
+      "claims": 23584,
+      "claims_per_million": 502.0,
+      "change_from_baseline": 12.3,
       "trend": "rising",
       "risk_level": "medium"
     },
     {
-      "code": "CAN",
-      "country": "Canada",
-      "region": "Americas",
-      "claims": 16268,
-      "claims_per_million": 428.0,
-      "change_from_baseline": 8.5,
-      "trend": "increasing",
+      "code": "NLD",
+      "country": "Netherlands",
+      "region": "Europe",
+      "claims": 7598,
+      "claims_per_million": 447.0,
+      "change_from_baseline": -5.0,
+      "trend": "stable",
       "risk_level": "low"
     },
     {
       "code": "GBR",
       "country": "United Kingdom",
       "region": "Europe",
-      "claims": 26031,
-      "claims_per_million": 389.0,
+      "claims": 25780,
+      "claims_per_million": 385.0,
+      "change_from_baseline": -7.9,
+      "trend": "stable",
+      "risk_level": "low"
+    },
+    {
+      "code": "CAN",
+      "country": "Canada",
+      "region": "Americas",
+      "claims": 13967,
+      "claims_per_million": 368.0,
+      "change_from_baseline": -6.9,
+      "trend": "stable",
+      "risk_level": "low"
+    },
+    {
+      "code": "POL",
+      "country": "Poland",
+      "region": "Europe",
+      "claims": 12509,
+      "claims_per_million": 329.0,
+      "change_from_baseline": 4.2,
+      "trend": "increasing",
+      "risk_level": "low"
+    },
+    {
+      "code": "MEX",
+      "country": "Mexico",
+      "region": "Latam",
+      "claims": 41216,
+      "claims_per_million": 322.0,
+      "change_from_baseline": 17.8,
+      "trend": "rising",
+      "risk_level": "medium"
+    },
+    {
+      "code": "BRA",
+      "country": "Brazil",
+      "region": "Latam",
+      "claims": 68627,
+      "claims_per_million": 321.0,
+      "change_from_baseline": 24.8,
+      "trend": "rising sharply",
+      "risk_level": "high"
+    },
+    {
+      "code": "FRA",
+      "country": "France",
+      "region": "Europe",
+      "claims": 20459,
+      "claims_per_million": 305.0,
       "change_from_baseline": -7.0,
       "trend": "stable",
       "risk_level": "low"
@@ -116,101 +156,61 @@
       "code": "KOR",
       "country": "South Korea",
       "region": "Asia",
-      "claims": 18470,
-      "claims_per_million": 355.0,
-      "change_from_baseline": 23.1,
-      "trend": "rising sharply",
-      "risk_level": "high"
-    },
-    {
-      "code": "POL",
-      "country": "Poland",
-      "region": "Europe",
-      "claims": 13215,
-      "claims_per_million": 348.0,
-      "change_from_baseline": 10.1,
-      "trend": "rising",
-      "risk_level": "medium"
-    },
-    {
-      "code": "MEX",
-      "country": "Mexico",
-      "region": "Latam",
-      "claims": 41523,
-      "claims_per_million": 324.0,
-      "change_from_baseline": 18.6,
-      "trend": "rising",
-      "risk_level": "medium"
-    },
-    {
-      "code": "FRA",
-      "country": "France",
-      "region": "Europe",
-      "claims": 21258,
-      "claims_per_million": 317.0,
-      "change_from_baseline": -3.4,
+      "claims": 14892,
+      "claims_per_million": 286.0,
+      "change_from_baseline": -0.7,
       "trend": "stable",
-      "risk_level": "low"
-    },
-    {
-      "code": "BRA",
-      "country": "Brazil",
-      "region": "Latam",
-      "claims": 59061,
-      "claims_per_million": 276.0,
-      "change_from_baseline": 7.4,
-      "trend": "increasing",
-      "risk_level": "low"
-    },
-    {
-      "code": "DEU",
-      "country": "Germany",
-      "region": "Europe",
-      "claims": 19144,
-      "claims_per_million": 231.0,
-      "change_from_baseline": 6.4,
-      "trend": "increasing",
       "risk_level": "low"
     },
     {
       "code": "JPN",
       "country": "Japan",
       "region": "Asia",
-      "claims": 25646,
-      "claims_per_million": 205.0,
-      "change_from_baseline": 2.6,
-      "trend": "increasing",
+      "claims": 31632,
+      "claims_per_million": 253.0,
+      "change_from_baseline": 26.5,
+      "trend": "rising sharply",
+      "risk_level": "high"
+    },
+    {
+      "code": "DEU",
+      "country": "Germany",
+      "region": "Europe",
+      "claims": 16535,
+      "claims_per_million": 199.0,
+      "change_from_baseline": -8.1,
+      "trend": "stable",
       "risk_level": "low"
     },
     {
       "code": "IDN",
       "country": "Indonesia",
       "region": "Asia",
-      "claims": 48892,
-      "claims_per_million": 179.0,
-      "change_from_baseline": 16.4,
-      "trend": "rising",
-      "risk_level": "medium"
+      "claims": 54309,
+      "claims_per_million": 199.0,
+      "change_from_baseline": 29.3,
+      "trend": "rising sharply",
+      "risk_level": "high"
     },
     {
       "code": "CHN",
       "country": "China",
       "region": "Asia",
-      "claims": 188501,
-      "claims_per_million": 133.0,
-      "change_from_baseline": 4.7,
-      "trend": "increasing",
+      "claims": 173006,
+      "claims_per_million": 123.0,
+      "change_from_baseline": -3.9,
+      "trend": "stable",
       "risk_level": "low"
     },
     {
       "code": "IND",
       "country": "India",
       "region": "Asia",
-      "claims": 97207,
-      "claims_per_million": 69.0,
-      "change_from_baseline": 2.3,
-      "trend": "increasing",
-      "risk_level": "low"
+      "claims": 115227,
+      "claims_per_million": 82.0,
+      "change_from_baseline": 21.3,
+      "trend": "rising sharply",
+      "risk_level": "high"
     }
   ],
   "timeseries": {
@@ -219,10 +219,10 @@
       "region": "Americas",
       "data": [
         {
-          "date": "2026-11-15",
-          "claims": 281969,
-          "claims_per_million": 852.0,
-          "trend": "rising sharply"
+          "date": "2026-11-22",
+          "claims": 206960,
+          "claims_per_million": 625.0,
+          "trend": "stable"
         }
       ]
     },
@@ -231,10 +231,10 @@
       "region": "Americas",
       "data": [
         {
-          "date": "2026-11-15",
-          "claims": 16268,
-          "claims_per_million": 428.0,
-          "trend": "increasing"
+          "date": "2026-11-22",
+          "claims": 13967,
+          "claims_per_million": 368.0,
+          "trend": "stable"
         }
       ]
     },
@@ -243,9 +243,9 @@
       "region": "Latam",
       "data": [
         {
-          "date": "2026-11-15",
-          "claims": 41523,
-          "claims_per_million": 324.0,
+          "date": "2026-11-22",
+          "claims": 41216,
+          "claims_per_million": 322.0,
           "trend": "rising"
         }
       ]
@@ -255,10 +255,10 @@
       "region": "Latam",
       "data": [
         {
-          "date": "2026-11-15",
-          "claims": 59061,
-          "claims_per_million": 276.0,
-          "trend": "increasing"
+          "date": "2026-11-22",
+          "claims": 68627,
+          "claims_per_million": 321.0,
+          "trend": "rising sharply"
         }
       ]
     },
@@ -267,9 +267,9 @@
       "region": "Europe",
       "data": [
         {
-          "date": "2026-11-15",
-          "claims": 26031,
-          "claims_per_million": 389.0,
+          "date": "2026-11-22",
+          "claims": 25780,
+          "claims_per_million": 385.0,
           "trend": "stable"
         }
       ]
@@ -279,10 +279,10 @@
       "region": "Europe",
       "data": [
         {
-          "date": "2026-11-15",
-          "claims": 19144,
-          "claims_per_million": 231.0,
-          "trend": "increasing"
+          "date": "2026-11-22",
+          "claims": 16535,
+          "claims_per_million": 199.0,
+          "trend": "stable"
         }
       ]
     },
@@ -291,9 +291,9 @@
       "region": "Europe",
       "data": [
         {
-          "date": "2026-11-15",
-          "claims": 21258,
-          "claims_per_million": 317.0,
+          "date": "2026-11-22",
+          "claims": 20459,
+          "claims_per_million": 305.0,
           "trend": "stable"
         }
       ]
@@ -303,10 +303,10 @@
       "region": "Europe",
       "data": [
         {
-          "date": "2026-11-15",
-          "claims": 27009,
-          "claims_per_million": 450.0,
-          "trend": "rising"
+          "date": "2026-11-22",
+          "claims": 31085,
+          "claims_per_million": 518.0,
+          "trend": "rising sharply"
         }
       ]
     },
@@ -315,9 +315,9 @@
       "region": "Europe",
       "data": [
         {
-          "date": "2026-11-15",
-          "claims": 24734,
-          "claims_per_million": 526.0,
+          "date": "2026-11-22",
+          "claims": 23584,
+          "claims_per_million": 502.0,
           "trend": "rising"
         }
       ]
@@ -327,10 +327,10 @@
       "region": "Europe",
       "data": [
         {
-          "date": "2026-11-15",
-          "claims": 9264,
-          "claims_per_million": 545.0,
-          "trend": "rising"
+          "date": "2026-11-22",
+          "claims": 7598,
+          "claims_per_million": 447.0,
+          "trend": "stable"
         }
       ]
     },
@@ -339,10 +339,10 @@
       "region": "Europe",
       "data": [
         {
-          "date": "2026-11-15",
-          "claims": 13215,
-          "claims_per_million": 348.0,
-          "trend": "rising"
+          "date": "2026-11-22",
+          "claims": 12509,
+          "claims_per_million": 329.0,
+          "trend": "increasing"
         }
       ]
     },
@@ -351,10 +351,10 @@
       "region": "Europe",
       "data": [
         {
-          "date": "2026-11-15",
-          "claims": 7362,
-          "claims_per_million": 736.0,
-          "trend": "rising sharply"
+          "date": "2026-11-22",
+          "claims": 7165,
+          "claims_per_million": 716.0,
+          "trend": "rising"
         }
       ]
     },
@@ -363,9 +363,9 @@
       "region": "Europe",
       "data": [
         {
-          "date": "2026-11-15",
-          "claims": 45848,
-          "claims_per_million": 539.0,
+          "date": "2026-11-22",
+          "claims": 46060,
+          "claims_per_million": 542.0,
           "trend": "increasing"
         }
       ]
@@ -375,10 +375,10 @@
       "region": "Asia",
       "data": [
         {
-          "date": "2026-11-15",
-          "claims": 188501,
-          "claims_per_million": 133.0,
-          "trend": "increasing"
+          "date": "2026-11-22",
+          "claims": 173006,
+          "claims_per_million": 123.0,
+          "trend": "stable"
         }
       ]
     },
@@ -387,10 +387,10 @@
       "region": "Asia",
       "data": [
         {
-          "date": "2026-11-15",
-          "claims": 25646,
-          "claims_per_million": 205.0,
-          "trend": "increasing"
+          "date": "2026-11-22",
+          "claims": 31632,
+          "claims_per_million": 253.0,
+          "trend": "rising sharply"
         }
       ]
     },
@@ -399,10 +399,10 @@
       "region": "Asia",
       "data": [
         {
-          "date": "2026-11-15",
-          "claims": 18470,
-          "claims_per_million": 355.0,
-          "trend": "rising sharply"
+          "date": "2026-11-22",
+          "claims": 14892,
+          "claims_per_million": 286.0,
+          "trend": "stable"
         }
       ]
     },
@@ -411,10 +411,10 @@
       "region": "Asia",
       "data": [
         {
-          "date": "2026-11-15",
-          "claims": 97207,
-          "claims_per_million": 69.0,
-          "trend": "increasing"
+          "date": "2026-11-22",
+          "claims": 115227,
+          "claims_per_million": 82.0,
+          "trend": "rising sharply"
         }
       ]
     },
@@ -423,10 +423,10 @@
       "region": "Asia",
       "data": [
         {
-          "date": "2026-11-15",
-          "claims": 48892,
-          "claims_per_million": 179.0,
-          "trend": "rising"
+          "date": "2026-11-22",
+          "claims": 54309,
+          "claims_per_million": 199.0,
+          "trend": "rising sharply"
         }
       ]
     },
@@ -435,9 +435,9 @@
       "region": "Oceania",
       "data": [
         {
-          "date": "2026-11-15",
-          "claims": 15371,
-          "claims_per_million": 591.0,
+          "date": "2026-11-22",
+          "claims": 14564,
+          "claims_per_million": 560.0,
           "trend": "rising sharply"
         }
       ]
@@ -447,9 +447,9 @@
       "region": "Oceania",
       "data": [
         {
-          "date": "2026-11-15",
-          "claims": 3152,
-          "claims_per_million": 630.0,
+          "date": "2026-11-22",
+          "claims": 3077,
+          "claims_per_million": 615.0,
           "trend": "increasing"
         }
       ]

@@ -3,7 +3,7 @@
     "source": "IMF DataMapper",
     "indicator": "LUR",
     "description": "Unemployment rate (% of labor force)",
-    "fetched_at": "2026-11-29T06:43:04.713370",
+    "fetched_at": "2026-12-06T06:50:07.435297",
     "available_years": [
       "2031",
       "2030",

@@ -6761,6 +6761,144 @@
         "non_reportable_short": 20105,
         "open_interest": 349733
       }
+    },
+    {
+      "date": "2026-12-13",
+      "timestamp": "2026-12-13T12:50:24.753269",
+      "futures_price": 3743.7,
+      "etf_price": 340.79,
+      "options_summary": {
+        "total_call_volume": 92199,
+        "total_put_volume": 91333,
+        "total_call_oi": 2041278,
+        "total_put_oi": 802039
+      },
+      "top_strikes": {
+        "calls": [
+          {
+            "strike": 450.0,
+            "total_call_volume": 236,
+            "total_put_volume": 36,
+            "total_call_oi": 154271,
+            "total_put_oi": 20,
+            "total_volume": 272,
+            "total_open_interest": 154291,
+            "net_volume": 200,
+            "net_open_interest": 154251
+          },
+          {
+            "strike": 490.0,
+            "total_call_volume": 65,
+            "total_put_volume": 6,
+            "total_call_oi": 139072,
+            "total_put_oi": 1,
+            "total_volume": 71,
+            "total_open_interest": 139073,
+            "net_volume": 59,
+            "net_open_interest": 139071
+          },
+          {
+            "strike": 485.0,
+            "total_call_volume": 55,
+            "total_put_volume": 4,
+            "total_call_oi": 115549,
+            "total_put_oi": 4,
+            "total_volume": 59,
+            "total_open_interest": 115553,
+            "net_volume": 51,
+            "net_open_interest": 115545
+          },
+          {
+            "strike": 495.0,
+            "total_call_volume": 25,
+            "total_put_volume": 3,
+            "total_call_oi": 83464,
+            "total_put_oi": 0,
+            "total_volume": 28,
+            "total_open_interest": 83464,
+            "net_volume": 22,
+            "net_open_interest": 83464
+          },
+          {
+            "strike": 400.0,
+            "total_call_volume": 855,
+            "total_put_volume": 2414,
+            "total_call_oi": 79370,
+            "total_put_oi": 4340,
+            "total_volume": 3269,
+            "total_open_interest": 83710,
+            "net_volume": -1559,
+            "net_open_interest": 75030
+          }
+        ],
+        "puts": [
+          {
+            "strike": 330.0,
+            "total_call_volume": 257,
+            "total_put_volume": 3467,
+            "total_call_oi": 8104,
+            "total_put_oi": 83380,
+            "total_volume": 3724,
+            "total_open_interest": 91484,
+            "net_volume": -3210,
+            "net_open_interest": -75276
+          },
+          {
+            "strike": 335.0,
+            "total_call_volume": 433,
+            "total_put_volume": 6418,
+            "total_call_oi": 3835,
+            "total_put_oi": 78378,
+            "total_volume": 6851,
+            "total_open_interest": 82213,
+            "net_volume": -5985,
+            "net_open_interest": -74543
+          },
+          {
+            "strike": 350.0,
+            "total_call_volume": 6285,
+            "total_put_volume": 254,
+            "total_call_oi": 50021,
+            "total_put_oi": 61639,
+            "total_volume": 6539,
+            "total_open_interest": 111660,
+            "net_volume": 6031,
+            "net_open_interest": -11618
+          },
+          {
+            "strike": 355.0,
+            "total_call_volume": 4371,
+            "total_put_volume": 58,
+            "total_call_oi": 12996,
+            "total_put_oi": 40562,
+            "total_volume": 4429,
+            "total_open_interest": 53558,
+            "net_volume": 4313,
+            "net_open_interest": -27566
+          },
+          {
+            "strike": 280.0,
+            "total_call_volume": 7,
+            "total_put_volume": 258,
+            "total_call_oi": 6019,
+            "total_put_oi": 39579,
+            "total_volume": 265,
+            "total_open_interest": 45598,
+            "net_volume": -251,
+            "net_open_interest": -33560
+          }
+        ]
+      },
+      "cot_latest": {
+        "date": "2026-12-08T00:00:00.000",
+        "commercial_long": 50115,
+        "commercial_short": 231378,
+        "non_commercial_long": 210058,
+        "non_commercial_short": 49798,
+        "non_reportable_long": 41050,
+        "non_reportable_short": 20047,
+        "open_interest": 352525
+      }
     }
   ]
 }

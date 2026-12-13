@@ -4,7 +4,7 @@
     "indicator": "Yield Curve Spread (10Y-2Y)",
     "description": "Difference between 10-year and 2-year government bond yields. Negative values (inverted curve) historically precede recessions.",
     "unit": "basis points (bps)",
-    "fetched_at": "2026-12-06T06:50:18.606592",
+    "fetched_at": "2026-12-13T12:47:13.191262",
     "warning_threshold": 0,
     "total_countries": 0,
     "inverted_count": 0

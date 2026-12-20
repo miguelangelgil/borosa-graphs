@@ -3,7 +3,7 @@
     "source": "IMF DataMapper",
     "indicator": "GGXWDG_NGDP",
     "description": "General Government Gross Debt (% of GDP)",
-    "fetched_at": "2026-12-13T12:44:16.993173",
+    "fetched_at": "2026-12-20T04:27:29.666866",
     "available_years": [
       "2031",
       "2030",

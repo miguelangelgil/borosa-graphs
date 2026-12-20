@@ -3,7 +3,7 @@
     "source": "World Bank",
     "indicator": "FM.LBL.BMNY.GD.ZS * NY.GDP.MKTP.CD",
     "description": "Broad money M2 (USD)",
-    "fetched_at": "2026-12-13T12:44:27.525282",
+    "fetched_at": "2026-12-20T04:27:33.098582",
     "available_years": [
       "2025",
       "2024",
@@ -72,9 +72,16 @@
         "isProjection": false
       },
       {
+        "code": "ARE",
+        "country": "UAE",
+        "value": 750141176040.0,
+        "region": "MENA",
+        "isProjection": false
+      },
+      {
         "code": "TUR",
         "country": "Turkey",
-        "value": 677339548756.0,
+        "value": 677339550435.0,
         "region": "Europe",
         "isProjection": false
       },
@@ -88,7 +95,7 @@
       {
         "code": "IDN",
         "country": "Indonesia",
-        "value": 615046553655.0,
+        "value": 615046553647.0,
         "region": "Asia",
         "isProjection": false
       },
@@ -109,7 +116,7 @@
       {
         "code": "EGY",
         "country": "Egypt",
-        "value": 282512596897.0,
+        "value": 282512597834.0,
         "region": "MENA",
         "isProjection": false
       },
@@ -130,7 +137,7 @@
       {
         "code": "MAR",
         "country": "Morocco",
-        "value": 221203552905.0,
+        "value": 221195367713.0,
         "region": "MENA",
         "isProjection": false
       },
@@ -158,7 +165,7 @@
       {
         "code": "COL",
         "country": "Colombia",
-        "value": 196948735071.0,
+        "value": 196948735055.0,
         "region": "Latam",
         "isProjection": false
       },
@@ -172,14 +179,14 @@
       {
         "code": "ROU",
         "country": "Romania",
-        "value": 177925240329.0,
+        "value": 177923913678.0,
         "region": "Europe",
         "isProjection": false
       },
       {
         "code": "PAK",
         "country": "Pakistan",
-        "value": 166515076427.0,
+        "value": 166515076549.0,
         "region": "Asia",
         "isProjection": false
       },
@@ -277,7 +284,7 @@
       {
         "code": "URY",
         "country": "Uruguay",
-        "value": 43929559601.0,
+        "value": 43929083948.0,
         "region": "Latam",
         "isProjection": false
       },
@@ -298,7 +305,7 @@
       {
         "code": "GHA",
         "country": "Ghana",
-        "value": 33010724454.0,
+        "value": 33010725330.0,
         "region": "Africa",
         "isProjection": false
       },
@@ -340,7 +347,7 @@
       {
         "code": "GEO",
         "country": "Georgia",
-        "value": 21026669642.0,
+        "value": 21034142058.0,
         "region": "Europe",
         "isProjection": false
       },
@@ -368,21 +375,21 @@
       {
         "code": "JAM",
         "country": "Jamaica",
-        "value": 14932294222.0,
+        "value": 14937251429.0,
         "region": "Latam",
         "isProjection": false
       },
       {
         "code": "UGA",
         "country": "Uganda",
-        "value": 13820875974.0,
+        "value": 13820875975.0,
         "region": "Africa",
         "isProjection": false
       },
       {
         "code": "MOZ",
         "country": "Mozambique",
-        "value": 13274185501.0,
+        "value": 13274185471.0,
         "region": "Africa",
         "isProjection": false
       },
@@ -524,7 +531,7 @@
       {
         "code": "EGY",
         "country": "Egypt",
-        "value": 325640692686.0,
+        "value": 325640693029.0,
         "region": "MENA",
         "isProjection": false
       },
@@ -594,14 +601,14 @@
       {
         "code": "MAR",
         "country": "Morocco",
-        "value": 190307171168.0,
+        "value": 190301846299.0,
         "region": "MENA",
         "isProjection": false
       },
       {
         "code": "COL",
         "country": "Colombia",
-        "value": 175066870447.0,
+        "value": 175066870462.0,
         "region": "Latam",
         "isProjection": false
       },
@@ -615,7 +622,7 @@
       {
         "code": "ROU",
         "country": "Romania",
-        "value": 161310102847.0,
+        "value": 161310979842.0,
         "region": "Europe",
         "isProjection": false
       },
@@ -874,7 +881,7 @@
       {
         "code": "MKD",
         "country": "North Macedonia",
-        "value": 10255697164.0,
+        "value": 10255696023.0,
         "region": "Europe",
         "isProjection": false
       },
@@ -888,7 +895,7 @@
       {
         "code": "BWA",
         "country": "Botswana",
-        "value": 8505211571.0,
+        "value": 8505211362.0,
         "region": "Africa",
         "isProjection": false
       },
@@ -1023,7 +1030,7 @@
       {
         "code": "EGY",
         "country": "Egypt",
-        "value": 346108551096.0,
+        "value": 346108554344.0,
         "region": "MENA",
         "isProjection": false
       },
@@ -1100,7 +1107,7 @@
       {
         "code": "MAR",
         "country": "Morocco",
-        "value": 172885347500.0,
+        "value": 172872928101.0,
         "region": "MENA",
         "isProjection": false
       },
@@ -1114,7 +1121,7 @@
       {
         "code": "ROU",
         "country": "Romania",
-        "value": 145680671739.0,
+        "value": 145680937135.0,
         "region": "Europe",
         "isProjection": false
       },
@@ -1380,7 +1387,7 @@
       {
         "code": "MKD",
         "country": "North Macedonia",
-        "value": 9293943233.0,
+        "value": 9293943287.0,
         "region": "Europe",
         "isProjection": false
       },
@@ -1401,7 +1408,7 @@
       {
         "code": "BWA",
         "country": "Botswana",
-        "value": 8095954502.0,
+        "value": 8095954303.0,
         "region": "Africa",
         "isProjection": false
       },
@@ -1620,7 +1627,7 @@
       {
         "code": "MAR",
         "country": "Morocco",
-        "value": 165918642150.0,
+        "value": 165908048449.0,
         "region": "MENA",
         "isProjection": false
       },
@@ -1641,14 +1648,14 @@
       {
         "code": "COL",
         "country": "Colombia",
-        "value": 144329326990.0,
+        "value": 144329327002.0,
         "region": "Latam",
         "isProjection": false
       },
       {
         "code": "ROU",
         "country": "Romania",
-        "value": 128621523602.0,
+        "value": 128622209440.0,
         "region": "Europe",
         "isProjection": false
       },
@@ -1816,7 +1823,7 @@
       {
         "code": "PRY",
         "country": "Paraguay",
-        "value": 20992168738.0,
+        "value": 20992168804.0,
         "region": "Latam",
         "isProjection": false
       },
@@ -1907,7 +1914,7 @@
       {
         "code": "MKD",
         "country": "North Macedonia",
-        "value": 8532781798.0,
+        "value": 8532781846.0,
         "region": "Europe",
         "isProjection": false
       },
@@ -2147,7 +2154,7 @@
       {
         "code": "MAR",
         "country": "Morocco",
-        "value": 173640981978.0,
+        "value": 173636973627.0,
         "region": "MENA",
         "isProjection": false
       },
@@ -2175,7 +2182,7 @@
       {
         "code": "COL",
         "country": "Colombia",
-        "value": 145979294079.0,
+        "value": 145979294092.0,
         "region": "Latam",
         "isProjection": false
       },
@@ -2189,7 +2196,7 @@
       {
         "code": "ROU",
         "country": "Romania",
-        "value": 135665561004.0,
+        "value": 135665017525.0,
         "region": "Europe",
         "isProjection": false
       },
@@ -2350,7 +2357,7 @@
       {
         "code": "PRY",
         "country": "Paraguay",
-        "value": 20781836026.0,
+        "value": 20781835918.0,
         "region": "Latam",
         "isProjection": false
       },
@@ -2441,7 +2448,7 @@
       {
         "code": "MKD",
         "country": "North Macedonia",
-        "value": 9111965617.0,
+        "value": 9111965559.0,
         "region": "Europe",
         "isProjection": false
       },
@@ -2716,7 +2723,7 @@
       {
         "code": "MAR",
         "country": "Morocco",
-        "value": 156380126268.0,
+        "value": 156375198632.0,
         "region": "MENA",
         "isProjection": false
       },
@@ -2744,14 +2751,14 @@
       {
         "code": "COL",
         "country": "Colombia",
-        "value": 126905246392.0,
+        "value": 126905246380.0,
         "region": "Latam",
         "isProjection": false
       },
       {
         "code": "ROU",
         "country": "Romania",
-        "value": 114832688707.0,
+        "value": 114832914187.0,
         "region": "Europe",
         "isProjection": false
       },
@@ -2912,7 +2919,7 @@
       {
         "code": "PRY",
         "country": "Paraguay",
-        "value": 19196379285.0,
+        "value": 19196379215.0,
         "region": "Latam",
         "isProjection": false
       },
@@ -2961,7 +2968,7 @@
       {
         "code": "TZA",
         "country": "Tanzania",
-        "value": 13042135319.0,
+        "value": 13042136160.0,
         "region": "Africa",
         "isProjection": false
       },
@@ -3285,7 +3292,7 @@
       {
         "code": "MAR",
         "country": "Morocco",
-        "value": 142508830663.0,
+        "value": 142505041465.0,
         "region": "MENA",
         "isProjection": false
       },
@@ -3306,7 +3313,7 @@
       {
         "code": "COL",
         "country": "Colombia",
-        "value": 119088831552.0,
+        "value": 119088831558.0,
         "region": "Latam",
         "isProjection": false
       },
@@ -3488,7 +3495,7 @@
       {
         "code": "PRY",
         "country": "Paraguay",
-        "value": 17469715637.0,
+        "value": 17469715699.0,
         "region": "Latam",
         "isProjection": false
       },
@@ -3530,7 +3537,7 @@
       {
         "code": "TZA",
         "country": "Tanzania",
-        "value": 12373502294.0,
+        "value": 12373509350.0,
         "region": "Africa",
         "isProjection": false
       },
@@ -3756,7 +3763,7 @@
       {
         "code": "POL",
         "country": "Poland",
-        "value": 400292713964.0,
+        "value": 400292750904.0,
         "region": "Europe",
         "isProjection": false
       },
@@ -3889,7 +3896,7 @@
       {
         "code": "COL",
         "country": "Colombia",
-        "value": 123352867691.0,
+        "value": 123352867692.0,
         "region": "Latam",
         "isProjection": false
       },
@@ -4057,7 +4064,7 @@
       {
         "code": "PRY",
         "country": "Paraguay",
-        "value": 17322736725.0,
+        "value": 17322736858.0,
         "region": "Latam",
         "isProjection": false
       },
@@ -4113,7 +4120,7 @@
       {
         "code": "TZA",
         "country": "Tanzania",
-        "value": 11407224206.0,
+        "value": 11407219001.0,
         "region": "Africa",
         "isProjection": false
       },
@@ -4169,7 +4176,7 @@
       {
         "code": "MKD",
         "country": "North Macedonia",
-        "value": 7166690607.0,
+        "value": 7166690562.0,
         "region": "Europe",
         "isProjection": false
       },
@@ -4346,7 +4353,7 @@
       {
         "code": "POL",
         "country": "Poland",
-        "value": 350424003389.0,
+        "value": 350423972485.0,
         "region": "Europe",
         "isProjection": false
       },
@@ -4458,7 +4465,7 @@
       {
         "code": "COL",
         "country": "Colombia",
-        "value": 152889979500.0,
+        "value": 152889979489.0,
         "region": "Latam",
         "isProjection": false
       },
@@ -4654,7 +4661,7 @@
       {
         "code": "PRY",
         "country": "Paraguay",
-        "value": 16353673987.0,
+        "value": 16353674126.0,
         "region": "Latam",
         "isProjection": false
       },
@@ -4717,7 +4724,7 @@
       {
         "code": "TZA",
         "country": "Tanzania",
-        "value": 11088337036.0,
+        "value": 11088341822.0,
         "region": "Africa",
         "isProjection": false
       },
@@ -4773,7 +4780,7 @@
       {
         "code": "MKD",
         "country": "North Macedonia",
-        "value": 6164560417.0,
+        "value": 6164560380.0,
         "region": "Europe",
         "isProjection": false
       },
@@ -4978,7 +4985,7 @@
       {
         "code": "POL",
         "country": "Poland",
-        "value": 320959839788.0,
+        "value": 320959812656.0,
         "region": "Europe",
         "isProjection": false
       },
@@ -5279,7 +5286,7 @@
       {
         "code": "PRY",
         "country": "Paraguay",
-        "value": 14949083050.0,
+        "value": 14949021103.0,
         "region": "Latam",
         "isProjection": false
       },
@@ -5335,7 +5342,7 @@
       {
         "code": "TZA",
         "country": "Tanzania",
-        "value": 10508562672.0,
+        "value": 10508477458.0,
         "region": "Africa",
         "isProjection": false
       },
@@ -5680,7 +5687,7 @@
       {
         "code": "COL",
         "country": "Colombia",
-        "value": 143786129887.0,
+        "value": 143786129905.0,
         "region": "Latam",
         "isProjection": false
       },
@@ -5904,7 +5911,7 @@
       {
         "code": "PRY",
         "country": "Paraguay",
-        "value": 15171202089.0,
+        "value": 15171170586.0,
         "region": "Latam",
         "isProjection": false
       },
@@ -5960,7 +5967,7 @@
       {
         "code": "TZA",
         "country": "Tanzania",
-        "value": 11113740204.0,
+        "value": 11105462003.0,
         "region": "Africa",
         "isProjection": false
       },
@@ -6522,7 +6529,7 @@
       {
         "code": "PRY",
         "country": "Paraguay",
-        "value": 15632510429.0,
+        "value": 15632532893.0,
         "region": "Latam",
         "isProjection": false
       },
@@ -6571,7 +6578,7 @@
       {
         "code": "TZA",
         "country": "Tanzania",
-        "value": 11264192887.0,
+        "value": 11259257325.0,
         "region": "Africa",
         "isProjection": false
       },
@@ -6655,7 +6662,7 @@
       {
         "code": "MKD",
         "country": "North Macedonia",
-        "value": 6081510361.0,
+        "value": 6081510383.0,
         "region": "Europe",
         "isProjection": false
       },
@@ -6944,7 +6951,7 @@
       {
         "code": "VEN",
         "country": "Venezuela",
-        "value": 125662045291.0,
+        "value": 125643661098.0,
         "region": "Latam",
         "isProjection": false
       },
@@ -7154,7 +7161,7 @@
       {
         "code": "PRY",
         "country": "Paraguay",
-        "value": 14038782235.0,
+        "value": 14093554662.0,
         "region": "Latam",
         "isProjection": false
       },
@@ -7210,7 +7217,7 @@
       {
         "code": "TZA",
         "country": "Tanzania",
-        "value": 10075140902.0,
+        "value": 10082131752.0,
         "region": "Africa",
         "isProjection": false
       },
@@ -7287,7 +7294,7 @@
       {
         "code": "MKD",
         "country": "North Macedonia",
-        "value": 5588411861.0,
+        "value": 5588411901.0,
         "region": "Europe",
         "isProjection": false
       },
@@ -7527,14 +7534,14 @@
       {
         "code": "VEN",
         "country": "Venezuela",
-        "value": 160433239035.0,
+        "value": 160517976071.0,
         "region": "Latam",
         "isProjection": false
       },
       {
         "code": "COL",
         "country": "Colombia",
-        "value": 158456676868.0,
+        "value": 158456676897.0,
         "region": "Latam",
         "isProjection": false
       },
@@ -7800,7 +7807,7 @@
       {
         "code": "PRY",
         "country": "Paraguay",
-        "value": 11334854295.0,
+        "value": 11343206675.0,
         "region": "Latam",
         "isProjection": false
       },
@@ -7835,7 +7842,7 @@
       {
         "code": "TZA",
         "country": "Tanzania",
-        "value": 9319255211.0,
+        "value": 9319285166.0,
         "region": "Africa",
         "isProjection": false
       },
@@ -8166,7 +8173,7 @@
       {
         "code": "COL",
         "country": "Colombia",
-        "value": 132822351325.0,
+        "value": 132822351349.0,
         "region": "Latam",
         "isProjection": false
       },
@@ -8425,7 +8432,7 @@
       {
         "code": "PRY",
         "country": "Paraguay",
-        "value": 10707310162.0,
+        "value": 10701218380.0,
         "region": "Latam",
         "isProjection": false
       },
@@ -8460,7 +8467,7 @@
       {
         "code": "TZA",
         "country": "Tanzania",
-        "value": 8360757033.0,
+        "value": 8360757248.0,
         "region": "Africa",
         "isProjection": false
       },
@@ -9069,13 +9076,6 @@
         "isProjection": false
       },
       {
-        "code": "PRY",
-        "country": "Paraguay",
-        "value": 8163326558.0,
-        "region": "Latam",
-        "isProjection": false
-      },
-      {
         "code": "HND",
         "country": "Honduras",
         "value": 8133444368.0,
@@ -9083,9 +9083,16 @@
         "isProjection": false
       },
       {
+        "code": "PRY",
+        "country": "Paraguay",
+        "value": 8123923061.0,
+        "region": "Latam",
+        "isProjection": false
+      },
+      {
         "code": "TZA",
         "country": "Tanzania",
-        "value": 7890513367.0,
+        "value": 7890847255.0,
         "region": "Africa",
         "isProjection": false
       },
@@ -9113,7 +9120,7 @@
       {
         "code": "MKD",
         "country": "North Macedonia",
-        "value": 4842077225.0,
+        "value": 4842077260.0,
         "region": "Europe",
         "isProjection": false
       },
@@ -9444,7 +9451,7 @@
       {
         "code": "COL",
         "country": "Colombia",
-        "value": 85827740375.0,
+        "value": 85827740362.0,
         "region": "Latam",
         "isProjection": false
       },
@@ -9703,14 +9710,14 @@
       {
         "code": "TZA",
         "country": "Tanzania",
-        "value": 6722938399.0,
+        "value": 6650051613.0,
         "region": "Africa",
         "isProjection": false
       },
       {
         "code": "PRY",
         "country": "Paraguay",
-        "value": 6539656170.0,
+        "value": 6539656174.0,
         "region": "Latam",
         "isProjection": false
       },
@@ -10349,14 +10356,14 @@
       {
         "code": "TZA",
         "country": "Tanzania",
-        "value": 6231761475.0,
+        "value": 6234817621.0,
         "region": "Africa",
         "isProjection": false
       },
       {
         "code": "PRY",
         "country": "Paraguay",
-        "value": 6144150536.0,
+        "value": 6144150524.0,
         "region": "Latam",
         "isProjection": false
       },
@@ -10377,7 +10384,7 @@
       {
         "code": "MKD",
         "country": "North Macedonia",
-        "value": 4737501485.0,
+        "value": 4737501448.0,
         "region": "Europe",
         "isProjection": false
       },
@@ -10736,7 +10743,7 @@
       {
         "code": "COL",
         "country": "Colombia",
-        "value": 69613186842.0,
+        "value": 69613186831.0,
         "region": "Latam",
         "isProjection": false
       },
@@ -11009,14 +11016,14 @@
       {
         "code": "TZA",
         "country": "Tanzania",
-        "value": 5002592603.0,
+        "value": 4998723986.0,
         "region": "Africa",
         "isProjection": false
       },
       {
         "code": "MKD",
         "country": "North Macedonia",
-        "value": 3965688836.0,
+        "value": 3965688865.0,
         "region": "Europe",
         "isProjection": false
       },
@@ -11389,7 +11396,7 @@
       {
         "code": "COL",
         "country": "Colombia",
-        "value": 52240198243.0,
+        "value": 52240198238.0,
         "region": "Latam",
         "isProjection": false
       },
@@ -11641,7 +11648,7 @@
       {
         "code": "TZA",
         "country": "Tanzania",
-        "value": 4118717649.0,
+        "value": 4125294122.0,
         "region": "Africa",
         "isProjection": false
       },
@@ -11669,7 +11676,7 @@
       {
         "code": "MKD",
         "country": "North Macedonia",
-        "value": 2797892549.0,
+        "value": 2797892568.0,
         "region": "Europe",
         "isProjection": false
       },
@@ -12014,7 +12021,7 @@
       {
         "code": "COL",
         "country": "Colombia",
-        "value": 45005118573.0,
+        "value": 45005118580.0,
         "region": "Latam",
         "isProjection": false
       },
@@ -12280,7 +12287,7 @@
       {
         "code": "TZA",
         "country": "Tanzania",
-        "value": 3764505409.0,
+        "value": 3765254962.0,
         "region": "Africa",
         "isProjection": false
       },
@@ -12322,7 +12329,7 @@
       {
         "code": "MKD",
         "country": "North Macedonia",
-        "value": 2219860441.0,
+        "value": 2219860426.0,
         "region": "Europe",
         "isProjection": false
       },
@@ -12667,7 +12674,7 @@
       {
         "code": "COL",
         "country": "Colombia",
-        "value": 33786602390.0,
+        "value": 33786602386.0,
         "region": "Latam",
         "isProjection": false
       },
@@ -12940,7 +12947,7 @@
       {
         "code": "TZA",
         "country": "Tanzania",
-        "value": 2895638502.0,
+        "value": 2895144092.0,
         "region": "Africa",
         "isProjection": false
       },
@@ -12968,7 +12975,7 @@
       {
         "code": "MKD",
         "country": "North Macedonia",
-        "value": 1913588631.0,
+        "value": 1913588618.0,
         "region": "Europe",
         "isProjection": false
       },
@@ -13320,7 +13327,7 @@
       {
         "code": "COL",
         "country": "Colombia",
-        "value": 25870766414.0,
+        "value": 25870766411.0,
         "region": "Latam",
         "isProjection": false
       },
@@ -13565,7 +13572,7 @@
       {
         "code": "TZA",
         "country": "Tanzania",
-        "value": 2674701079.0,
+        "value": 2676026129.0,
         "region": "Africa",
         "isProjection": false
       },
@@ -13614,7 +13621,7 @@
       {
         "code": "MKD",
         "country": "North Macedonia",
-        "value": 1493938545.0,
+        "value": 1493938536.0,
         "region": "Europe",
         "isProjection": false
       },
@@ -13952,7 +13959,7 @@
       {
         "code": "COL",
         "country": "Colombia",
-        "value": 26891603281.0,
+        "value": 26891603277.0,
         "region": "Latam",
         "isProjection": false
       },
@@ -14197,7 +14204,7 @@
       {
         "code": "TZA",
         "country": "Tanzania",
-        "value": 2435711548.0,
+        "value": 2437008108.0,
         "region": "Africa",
         "isProjection": false
       },
@@ -14267,7 +14274,7 @@
       {
         "code": "MKD",
         "country": "North Macedonia",
-        "value": 1064292484.0,
+        "value": 1064292490.0,
         "region": "Europe",
         "isProjection": false
       },
@@ -14584,7 +14591,7 @@
       {
         "code": "COL",
         "country": "Colombia",
-        "value": 27996165267.0,
+        "value": 27996165263.0,
         "region": "Latam",
         "isProjection": false
       },
@@ -14829,7 +14836,7 @@
       {
         "code": "TZA",
         "country": "Tanzania",
-        "value": 2138621717.0,
+        "value": 2140669108.0,
         "region": "Africa",
         "isProjection": false
       },
@@ -14885,7 +14892,7 @@
       {
         "code": "MKD",
         "country": "North Macedonia",
-        "value": 1095019686.0,
+        "value": 1095019680.0,
         "region": "Europe",
         "isProjection": false
       },
@@ -16437,12 +16444,12 @@
         },
         {
           "year": "2023",
-          "value": 8095954502.0,
+          "value": 8095954303.0,
           "isProjection": false
         },
         {
           "year": "2024",
-          "value": 8505211571.0,
+          "value": 8505211362.0,
           "isProjection": false
         }
       ]
@@ -17114,37 +17121,37 @@
       "data": [
         {
           "year": "2001",
-          "value": 27996165267.0,
+          "value": 27996165263.0,
           "isProjection": false
         },
         {
           "year": "2002",
-          "value": 26891603281.0,
+          "value": 26891603277.0,
           "isProjection": false
         },
         {
           "year": "2003",
-          "value": 25870766414.0,
+          "value": 25870766411.0,
           "isProjection": false
         },
         {
           "year": "2004",
-          "value": 33786602390.0,
+          "value": 33786602386.0,
           "isProjection": false
         },
         {
           "year": "2005",
-          "value": 45005118573.0,
+          "value": 45005118580.0,
           "isProjection": false
         },
         {
           "year": "2006",
-          "value": 52240198243.0,
+          "value": 52240198238.0,
           "isProjection": false
         },
         {
           "year": "2007",
-          "value": 69613186842.0,
+          "value": 69613186831.0,
           "isProjection": false
         },
         {
@@ -17154,7 +17161,7 @@
         },
         {
           "year": "2009",
-          "value": 85827740375.0,
+          "value": 85827740362.0,
           "isProjection": false
         },
         {
@@ -17164,12 +17171,12 @@
         },
         {
           "year": "2011",
-          "value": 132822351325.0,
+          "value": 132822351349.0,
           "isProjection": false
         },
         {
           "year": "2012",
-          "value": 158456676868.0,
+          "value": 158456676897.0,
           "isProjection": false
         },
         {
@@ -17184,7 +17191,7 @@
         },
         {
           "year": "2015",
-          "value": 143786129887.0,
+          "value": 143786129905.0,
           "isProjection": false
         },
         {
@@ -17194,32 +17201,32 @@
         },
         {
           "year": "2017",
-          "value": 152889979500.0,
+          "value": 152889979489.0,
           "isProjection": false
         },
         {
           "year": "2018",
-          "value": 123352867691.0,
+          "value": 123352867692.0,
           "isProjection": false
         },
         {
           "year": "2019",
-          "value": 119088831552.0,
+          "value": 119088831558.0,
           "isProjection": false
         },
         {
           "year": "2020",
-          "value": 126905246392.0,
+          "value": 126905246380.0,
           "isProjection": false
         },
         {
           "year": "2021",
-          "value": 145979294079.0,
+          "value": 145979294092.0,
           "isProjection": false
         },
         {
           "year": "2022",
-          "value": 144329326990.0,
+          "value": 144329327002.0,
           "isProjection": false
         },
         {
@@ -17229,12 +17236,12 @@
         },
         {
           "year": "2024",
-          "value": 175066870447.0,
+          "value": 175066870462.0,
           "isProjection": false
         },
         {
           "year": "2025",
-          "value": 196948735071.0,
+          "value": 196948735055.0,
           "isProjection": false
         }
       ]
@@ -18131,17 +18138,17 @@
         },
         {
           "year": "2023",
-          "value": 346108551096.0,
+          "value": 346108554344.0,
           "isProjection": false
         },
         {
           "year": "2024",
-          "value": 325640692686.0,
+          "value": 325640693029.0,
           "isProjection": false
         },
         {
           "year": "2025",
-          "value": 282512596897.0,
+          "value": 282512597834.0,
           "isProjection": false
         }
       ]
@@ -18449,7 +18456,7 @@
         },
         {
           "year": "2025",
-          "value": 21026669642.0,
+          "value": 21034142058.0,
           "isProjection": false
         }
       ]
@@ -18580,7 +18587,7 @@
         },
         {
           "year": "2025",
-          "value": 33010724454.0,
+          "value": 33010725330.0,
           "isProjection": false
         }
       ]
@@ -19336,7 +19343,7 @@
         },
         {
           "year": "2025",
-          "value": 615046553655.0,
+          "value": 615046553647.0,
           "isProjection": false
         }
       ]
@@ -19795,7 +19802,7 @@
         },
         {
           "year": "2025",
-          "value": 14932294222.0,
+          "value": 14937251429.0,
           "isProjection": false
         }
       ]
@@ -21418,37 +21425,37 @@
         },
         {
           "year": "2019",
-          "value": 142508830663.0,
+          "value": 142505041465.0,
           "isProjection": false
         },
         {
           "year": "2020",
-          "value": 156380126268.0,
+          "value": 156375198632.0,
           "isProjection": false
         },
         {
           "year": "2021",
-          "value": 173640981978.0,
+          "value": 173636973627.0,
           "isProjection": false
         },
         {
           "year": "2022",
-          "value": 165918642150.0,
+          "value": 165908048449.0,
           "isProjection": false
         },
         {
           "year": "2023",
-          "value": 172885347500.0,
+          "value": 172872928101.0,
           "isProjection": false
         },
         {
           "year": "2024",
-          "value": 190307171168.0,
+          "value": 190301846299.0,
           "isProjection": false
         },
         {
           "year": "2025",
-          "value": 221203552905.0,
+          "value": 221195367713.0,
           "isProjection": false
         }
       ]
@@ -21579,7 +21586,7 @@
         },
         {
           "year": "2025",
-          "value": 13274185501.0,
+          "value": 13274185471.0,
           "isProjection": false
         }
       ]
@@ -22089,42 +22096,42 @@
       "data": [
         {
           "year": "2001",
-          "value": 1095019686.0,
+          "value": 1095019680.0,
           "isProjection": false
         },
         {
           "year": "2002",
-          "value": 1064292484.0,
+          "value": 1064292490.0,
           "isProjection": false
         },
         {
           "year": "2003",
-          "value": 1493938545.0,
+          "value": 1493938536.0,
           "isProjection": false
         },
         {
           "year": "2004",
-          "value": 1913588631.0,
+          "value": 1913588618.0,
           "isProjection": false
         },
         {
           "year": "2005",
-          "value": 2219860441.0,
+          "value": 2219860426.0,
           "isProjection": false
         },
         {
           "year": "2006",
-          "value": 2797892549.0,
+          "value": 2797892568.0,
           "isProjection": false
         },
         {
           "year": "2007",
-          "value": 3965688836.0,
+          "value": 3965688865.0,
           "isProjection": false
         },
         {
           "year": "2008",
-          "value": 4737501485.0,
+          "value": 4737501448.0,
           "isProjection": false
         },
         {
@@ -22134,7 +22141,7 @@
         },
         {
           "year": "2010",
-          "value": 4842077225.0,
+          "value": 4842077260.0,
           "isProjection": false
         },
         {
@@ -22149,12 +22156,12 @@
         },
         {
           "year": "2013",
-          "value": 5588411861.0,
+          "value": 5588411901.0,
           "isProjection": false
         },
         {
           "year": "2014",
-          "value": 6081510361.0,
+          "value": 6081510383.0,
           "isProjection": false
         },
         {
@@ -22169,12 +22176,12 @@
         },
         {
           "year": "2017",
-          "value": 6164560417.0,
+          "value": 6164560380.0,
           "isProjection": false
         },
         {
           "year": "2018",
-          "value": 7166690607.0,
+          "value": 7166690562.0,
           "isProjection": false
         },
         {
@@ -22189,22 +22196,22 @@
         },
         {
           "year": "2021",
-          "value": 9111965617.0,
+          "value": 9111965559.0,
           "isProjection": false
         },
         {
           "year": "2022",
-          "value": 8532781798.0,
+          "value": 8532781846.0,
           "isProjection": false
         },
         {
           "year": "2023",
-          "value": 9293943233.0,
+          "value": 9293943287.0,
           "isProjection": false
         },
         {
           "year": "2024",
-          "value": 10255697164.0,
+          "value": 10255696023.0,
           "isProjection": false
         }
       ]
@@ -22552,7 +22559,7 @@
         },
         {
           "year": "2025",
-          "value": 166515076427.0,
+          "value": 166515076549.0,
           "isProjection": false
         }
       ]
@@ -22644,77 +22651,77 @@
         },
         {
           "year": "2008",
-          "value": 6144150536.0,
+          "value": 6144150524.0,
           "isProjection": false
         },
         {
           "year": "2009",
-          "value": 6539656170.0,
+          "value": 6539656174.0,
           "isProjection": false
         },
         {
           "year": "2010",
-          "value": 8163326558.0,
+          "value": 8123923061.0,
           "isProjection": false
         },
         {
           "year": "2011",
-          "value": 10707310162.0,
+          "value": 10701218380.0,
           "isProjection": false
         },
         {
           "year": "2012",
-          "value": 11334854295.0,
+          "value": 11343206675.0,
           "isProjection": false
         },
         {
           "year": "2013",
-          "value": 14038782235.0,
+          "value": 14093554662.0,
           "isProjection": false
         },
         {
           "year": "2014",
-          "value": 15632510429.0,
+          "value": 15632532893.0,
           "isProjection": false
         },
         {
           "year": "2015",
-          "value": 15171202089.0,
+          "value": 15171170586.0,
           "isProjection": false
         },
         {
           "year": "2016",
-          "value": 14949083050.0,
+          "value": 14949021103.0,
           "isProjection": false
         },
         {
           "year": "2017",
-          "value": 16353673987.0,
+          "value": 16353674126.0,
           "isProjection": false
         },
         {
           "year": "2018",
-          "value": 17322736725.0,
+          "value": 17322736858.0,
           "isProjection": false
         },
         {
           "year": "2019",
-          "value": 17469715637.0,
+          "value": 17469715699.0,
           "isProjection": false
         },
         {
           "year": "2020",
-          "value": 19196379285.0,
+          "value": 19196379215.0,
           "isProjection": false
         },
         {
           "year": "2021",
-          "value": 20781836026.0,
+          "value": 20781835918.0,
           "isProjection": false
         },
         {
           "year": "2022",
-          "value": 20992168738.0,
+          "value": 20992168804.0,
           "isProjection": false
         },
         {
@@ -23042,17 +23049,17 @@
         },
         {
           "year": "2016",
-          "value": 320959839788.0,
+          "value": 320959812656.0,
           "isProjection": false
         },
         {
           "year": "2017",
-          "value": 350424003389.0,
+          "value": 350423972485.0,
           "isProjection": false
         },
         {
           "year": "2018",
-          "value": 400292713964.0,
+          "value": 400292750904.0,
           "isProjection": false
         },
         {
@@ -23319,32 +23326,32 @@
         },
         {
           "year": "2020",
-          "value": 114832688707.0,
+          "value": 114832914187.0,
           "isProjection": false
         },
         {
           "year": "2021",
-          "value": 135665561004.0,
+          "value": 135665017525.0,
           "isProjection": false
         },
         {
           "year": "2022",
-          "value": 128621523602.0,
+          "value": 128622209440.0,
           "isProjection": false
         },
         {
           "year": "2023",
-          "value": 145680671739.0,
+          "value": 145680937135.0,
           "isProjection": false
         },
         {
           "year": "2024",
-          "value": 161310102847.0,
+          "value": 161310979842.0,
           "isProjection": false
         },
         {
           "year": "2025",
-          "value": 177925240329.0,
+          "value": 177923913678.0,
           "isProjection": false
         }
       ]
@@ -24465,102 +24472,102 @@
       "data": [
         {
           "year": "2001",
-          "value": 2138621717.0,
+          "value": 2140669108.0,
           "isProjection": false
         },
         {
           "year": "2002",
-          "value": 2435711548.0,
+          "value": 2437008108.0,
           "isProjection": false
         },
         {
           "year": "2003",
-          "value": 2674701079.0,
+          "value": 2676026129.0,
           "isProjection": false
         },
         {
           "year": "2004",
-          "value": 2895638502.0,
+          "value": 2895144092.0,
           "isProjection": false
         },
         {
           "year": "2005",
-          "value": 3764505409.0,
+          "value": 3765254962.0,
           "isProjection": false
         },
         {
           "year": "2006",
-          "value": 4118717649.0,
+          "value": 4125294122.0,
           "isProjection": false
         },
         {
           "year": "2007",
-          "value": 5002592603.0,
+          "value": 4998723986.0,
           "isProjection": false
         },
         {
           "year": "2008",
-          "value": 6231761475.0,
+          "value": 6234817621.0,
           "isProjection": false
         },
         {
           "year": "2009",
-          "value": 6722938399.0,
+          "value": 6650051613.0,
           "isProjection": false
         },
         {
           "year": "2010",
-          "value": 7890513367.0,
+          "value": 7890847255.0,
           "isProjection": false
         },
         {
           "year": "2011",
-          "value": 8360757033.0,
+          "value": 8360757248.0,
           "isProjection": false
         },
         {
           "year": "2012",
-          "value": 9319255211.0,
+          "value": 9319285166.0,
           "isProjection": false
         },
         {
           "year": "2013",
-          "value": 10075140902.0,
+          "value": 10082131752.0,
           "isProjection": false
         },
         {
           "year": "2014",
-          "value": 11264192887.0,
+          "value": 11259257325.0,
           "isProjection": false
         },
         {
           "year": "2015",
-          "value": 11113740204.0,
+          "value": 11105462003.0,
           "isProjection": false
         },
         {
           "year": "2016",
-          "value": 10508562672.0,
+          "value": 10508477458.0,
           "isProjection": false
         },
         {
           "year": "2017",
-          "value": 11088337036.0,
+          "value": 11088341822.0,
           "isProjection": false
         },
         {
           "year": "2018",
-          "value": 11407224206.0,
+          "value": 11407219001.0,
           "isProjection": false
         },
         {
           "year": "2019",
-          "value": 12373502294.0,
+          "value": 12373509350.0,
           "isProjection": false
         },
         {
           "year": "2020",
-          "value": 13042135319.0,
+          "value": 13042136160.0,
           "isProjection": false
         },
         {
@@ -24963,7 +24970,7 @@
         },
         {
           "year": "2025",
-          "value": 677339548756.0,
+          "value": 677339550435.0,
           "isProjection": false
         }
       ]
@@ -25094,7 +25101,7 @@
         },
         {
           "year": "2025",
-          "value": 13820875974.0,
+          "value": 13820875975.0,
           "isProjection": false
         }
       ]
@@ -25352,6 +25359,11 @@
         {
           "year": "2024",
           "value": 630420188972.0,
+          "isProjection": false
+        },
+        {
+          "year": "2025",
+          "value": 750141176040.0,
           "isProjection": false
         }
       ]
@@ -25739,7 +25751,7 @@
         },
         {
           "year": "2025",
-          "value": 43929559601.0,
+          "value": 43929083948.0,
           "isProjection": false
         }
       ]
@@ -25876,12 +25888,12 @@
         },
         {
           "year": "2012",
-          "value": 160433239035.0,
+          "value": 160517976071.0,
           "isProjection": false
         },
         {
           "year": "2013",
-          "value": 125662045291.0,
+          "value": 125643661098.0,
           "isProjection": false
         }
       ]
@@ -26139,127 +26151,127 @@
       "data": [
         {
           "year": "2001",
-          "value": 24763611027553.0,
+          "value": 24763613074934.0,
           "isProjection": false
         },
         {
           "year": "2002",
-          "value": 25593930081746.0,
+          "value": 25593931378308.0,
           "isProjection": false
         },
         {
           "year": "2003",
-          "value": 28252299832074.0,
+          "value": 28252301157112.0,
           "isProjection": false
         },
         {
           "year": "2004",
-          "value": 31333223902505.0,
+          "value": 31333223408078.0,
           "isProjection": false
         },
         {
           "year": "2005",
-          "value": 34133953257747.0,
+          "value": 34133954007292.0,
           "isProjection": false
         },
         {
           "year": "2006",
-          "value": 37482327413718.0,
+          "value": 37482333990205.0,
           "isProjection": false
         },
         {
           "year": "2007",
-          "value": 42111459688114.0,
+          "value": 42111455819515.0,
           "isProjection": false
         },
         {
           "year": "2008",
-          "value": 48039952582077.0,
+          "value": 48039955638174.0,
           "isProjection": false
         },
         {
           "year": "2009",
-          "value": 49414374791899.0,
+          "value": 49414301905104.0,
           "isProjection": false
         },
         {
           "year": "2010",
-          "value": 54183460590052.0,
+          "value": 54183421520478.0,
           "isProjection": false
         },
         {
           "year": "2011",
-          "value": 61209400117936.0,
+          "value": 61209394026393.0,
           "isProjection": false
         },
         {
           "year": "2012",
-          "value": 65182439096717.0,
+          "value": 65182532216117.0,
           "isProjection": false
         },
         {
           "year": "2013",
-          "value": 67296120238975.0,
+          "value": 67296163618099.0,
           "isProjection": false
         },
         {
           "year": "2014",
-          "value": 70253724811691.0,
+          "value": 70253719898615.0,
           "isProjection": false
         },
         {
           "year": "2015",
-          "value": 70639582555207.0,
+          "value": 70639574245521.0,
           "isProjection": false
         },
         {
           "year": "2016",
-          "value": 74101494853099.0,
+          "value": 74101494678806.0,
           "isProjection": false
         },
         {
           "year": "2017",
-          "value": 76320806461921.0,
+          "value": 76320806435894.0,
           "isProjection": false
         },
         {
           "year": "2018",
-          "value": 80143023089689.0,
+          "value": 80143023121513.0,
           "isProjection": false
         },
         {
           "year": "2019",
-          "value": 83657182017180.0,
+          "value": 83657178235106.0,
           "isProjection": false
         },
         {
           "year": "2020",
-          "value": 93262470691203.0,
+          "value": 93262465989806.0,
           "isProjection": false
         },
         {
           "year": "2021",
-          "value": 103497240427679.0,
+          "value": 103497235875696.0,
           "isProjection": false
         },
         {
           "year": "2022",
-          "value": 101138851942119.0,
+          "value": 101138842034382.0,
           "isProjection": false
         },
         {
           "year": "2023",
-          "value": 102512387885709.0,
+          "value": 102512375734809.0,
           "isProjection": false
         },
         {
           "year": "2024",
-          "value": 106114844997693.0,
+          "value": 106114840548827.0,
           "isProjection": false
         },
         {
           "year": "2025",
-          "value": 54205360836874.0,
+          "value": 54955504458602.0,
           "isProjection": false
         }
       ]

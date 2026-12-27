@@ -3,7 +3,7 @@
     "source": "World Bank",
     "indicator": "FM.LBL.BMNY.GD.ZS * NY.GDP.MKTP.CD",
     "description": "Broad money M2 (USD)",
-    "fetched_at": "2026-12-20T04:27:33.098582",
+    "fetched_at": "2026-12-27T05:06:06.939196",
     "available_years": [
       "2025",
       "2024",

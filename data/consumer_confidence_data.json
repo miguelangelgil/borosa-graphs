@@ -4,53 +4,53 @@
     "indicator": "Consumer Confidence Index",
     "description": "Consumer confidence below 100 indicates pessimism about the economy. Declining confidence typically precedes reduced consumer spending.",
     "unit": "index (baseline 100)",
-    "fetched_at": "2026-12-13T12:50:22.003154",
+    "fetched_at": "2026-12-27T05:07:35.839160",
     "baseline": 100,
     "total_countries": 15,
     "negative_sentiment_count": 15,
-    "average_confidence": 16.6
+    "average_confidence": 17.0
   },
   "data": [
     {
       "code": "ITA",
       "country": "Italy",
       "region": "Europe",
-      "value": -23.3,
-      "sentiment": "negative"
-    },
-    {
-      "code": "FRA",
-      "country": "France",
-      "region": "Europe",
-      "value": -21.9,
+      "value": -24.9,
       "sentiment": "negative"
     },
     {
       "code": "AUS",
       "country": "Australia",
       "region": "Oceania",
-      "value": -20.0,
+      "value": -22.0,
+      "sentiment": "negative"
+    },
+    {
+      "code": "FRA",
+      "country": "France",
+      "region": "Europe",
+      "value": -20.2,
       "sentiment": "negative"
     },
     {
       "code": "NLD",
       "country": "Netherlands",
       "region": "Europe",
-      "value": -19.0,
+      "value": -16.6,
       "sentiment": "negative"
     },
     {
       "code": "GBR",
       "country": "United Kingdom",
       "region": "Europe",
-      "value": -17.8,
+      "value": -16.2,
       "sentiment": "negative"
     },
     {
       "code": "DEU",
       "country": "Germany",
       "region": "Europe",
-      "value": -14.5,
+      "value": -14.3,
       "sentiment": "negative"
     },
     {
@@ -64,7 +64,7 @@
       "code": "SWE",
       "country": "Sweden",
       "region": "Europe",
-      "value": -7.9,
+      "value": -7.7,
       "sentiment": "negative"
     },
     {
@@ -85,28 +85,28 @@
       "code": "MEX",
       "country": "Mexico",
       "region": "Americas",
-      "value": 45.1,
+      "value": 45.0,
       "sentiment": "negative"
     },
     {
       "code": "USA",
       "country": "United States",
       "region": "Americas",
-      "value": 51.6,
+      "value": 55.4,
       "sentiment": "negative"
     },
     {
       "code": "BRA",
       "country": "Brazil",
       "region": "Latam",
-      "value": 84.7,
+      "value": 83.5,
       "sentiment": "negative"
     },
     {
       "code": "TUR",
       "country": "Turkey",
       "region": "Europe",
-      "value": 84.8,
+      "value": 86.8,
       "sentiment": "negative"
     },
     {
